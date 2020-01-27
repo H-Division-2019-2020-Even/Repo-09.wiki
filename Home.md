@@ -13,6 +13,7 @@ Welcome to the Repo-09 wiki!
 |6.|Should the machine be user-friendly?|Yes|Objective|
 |7.|What other features are expected?|It should have an indicator to signal process completion, it should be non-stick, it should also contain a dispenser for dispencing the balls and speed control mechanism |Function|
 |8.|What should be the cost of the machine?|It should be less than Rs.4000|Constraints|
+|9.|Machine should be fully automatic or semi-automatic|It should be semi-automatic|Function
 
 ## 1.2 Basic Survey and requirements
 |Sl No.|Observation from Surveys|Requirements|
@@ -23,6 +24,7 @@ Welcome to the Repo-09 wiki!
 |4.|No. of dough balls per minute|The machine should make 2 dough balls per minute|
 |5.|Materials to be used|Materials used to build, must be non-toxic, non-stick and lightweight|
 
+
 ## 1.3 Identifying Client's Objectives
 |SL no.| Objectives|
 |-----|-----|
@@ -31,6 +33,8 @@ Welcome to the Repo-09 wiki!
 |3.|Should consume very less power.|
 |4.|Machine should have less maintenance.|
 |5.|Machine should work on both normal electricity and in invertor too.|
+
+### Problem definition version 1.1:- Design a semi-automatic dough ball making machine, which should be portable and user-friendly. The machine should consume less power and should have less maintenance. It should work on both normal electricity and invertor if the power supply goes.
 
 ## 1.4 Identify constraints
 |Sl no.|Constraints|
@@ -41,12 +45,17 @@ Welcome to the Repo-09 wiki!
 |4.|Machine should work for a minimum of 3 hours|
 |5.|Machine should cost less than Rs 4000|
 
+### Problem definition version 1.2:- Design a semi-automatic dough ball making machine, which should be portable and user-friendly. The machine should consume less power and should have less maintenance. It should work on both normal electricity and invertor if the power supply goes. The machine should weigh less than 4 kgs. The dimension of the machine is 1.5ft x 1.5ft x 1.5ft. It should work for a minimum of 3 hours continuously, making 2 dough balls per minute. The cost of machine should not be more than Rs. 4000.
+
 ## 1.5 Establish Functions
 |Sl No.|Functions|
 |-----|----|
 |1.|Store the dough balls|
-|2.|Blade to cut the dough|
-|3.|It should have a rotating disk for rotating the dough|
-|4.|A dispenser to dispense the balls|
-|5.|Should have digital display|
-|6.|It should have speed control mechanism|
+|2.|It should have a rotating disk for rotating the dough|
+|3.|A dispenser to dispense the balls|
+|4.|Should have digital display|
+|5.|It should have speed control mechanism|'
+
+### Problem definition version 1.3:- Design a semi-automatic dough ball making machine, which should be portable and user-friendly. The machine should consume less power and should have less maintenance. It should work on both normal electricity and invertor if the power supply goes. The machine should weigh less than 4 kgs. The dimension of the machine is 1.5ft x 1.5ft x 1.5ft. It should work for a minimum of 3 hours continuously, making 2 dough balls per minute. The cost of the machine should not be more than Rs. 4000. There must be a container to store the dough balls for some time. There must a rotating disk for rotating the dough balls and a dispenser to dispense the balls. The machine should have a digital panel display with a speed control mechanism for user-friendly operation.
+ 
+ 
