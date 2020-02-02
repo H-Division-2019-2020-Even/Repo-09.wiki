@@ -58,6 +58,19 @@ Welcome to the Repo-09 wiki!
 
 ### Problem definition version 1.3:- Design a semi-automatic laddu making machine, which should be portable and user-friendly. The machine should consume less power and should have less maintenance. It should work on both normal electricity and invertor if the power supply goes. The machine should weigh less than 4 kgs. The dimension of the machine is 1.5ft x 1.5ft x 1.5ft. It should work for a minimum of 3 hours continuously, making 2 laddus per minute. The cost of the machine should not be more than Rs. 4000. There must be a container to store the laddus for some time. There must a rotating disk for rotating the laddus and a dispenser to dispense the laddus. The machine should have a digital panel display with a speed control mechanism for user-friendly operation.
 
+# 2. Conceptual Design and Product Architecture
+## 2.1 Establishing Functions
+|Sl No.|Functions|
+|---|-------|
+|1.|Store the laddus|
+|2.|Compressing the dough into laddu making mechanism|
+|3.|Converting the dough into cylindrical strip|
+|4.|Blade to cut the dough|
+|5.|On/Off Switch|
+|6.|Digital Display or buzzer|
+|7.|Speed control mechanism|
+
+
 
 
  
