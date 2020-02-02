@@ -70,7 +70,7 @@ Welcome to the Repo-09 wiki!
 |6.|Digital Display or buzzer|
 |7.|Speed control mechanism|
 
-![](WhatsApp Image 2020-02-02 at 9.07.05 PM.jpeg)
+![](![](WhatsApp Image 2020-02-02 at 9.07.05 PM.jpeg))
 
 
 
