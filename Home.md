@@ -1,5 +1,5 @@
 Welcome to the Repo-09 wiki!
-# 1.**Problem Definition**
+# 1.**Problem Definition**![](WhatsApp Image 2020-02-02 at 9.07.05 PM.jpeg)
 ## **Need Statement**:-* Diminishing skilled labor for rolling sweets the laddu balls has created a need for a machine that can not only roll laddus but also could be extended to make gulab jamun and rosugulla dough balls.
 
 
@@ -69,6 +69,8 @@ Welcome to the Repo-09 wiki!
 |5.|On/Off Switch|
 |6.|Digital Display or buzzer|
 |7.|Speed control mechanism|
+
+![](WhatsApp Image 2020-02-02 at 9.07.05 PM.jpeg)
 
 
 
