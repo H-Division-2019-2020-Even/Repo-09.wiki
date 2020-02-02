@@ -1,6 +1,6 @@
 Welcome to the Repo-09 wiki!
 # 1.**Problem Definition**
-## **Need Statement**:-* Diminishing skilled labor for rolling sweets the laddu balls has created a need for a machine that can not only roll laddus but also could be extended to make gulab jamun and rosugulla dough balls.
+## **Need Statement**:-Diminishing skilled labor for rolling sweets the laddu balls has created a need for a machine that can not only roll laddus but also could be extended to make gulab jamun and rosugulla dough balls.
 
 
 |Sl No.|Questions|Answers|Objective/Constraints/Functions|
@@ -72,8 +72,7 @@ Welcome to the Repo-09 wiki!
 
 ## 2.2 Function Tree
 
-F:\WhatsApp Image 2020-02-02 at 9.07.05 PM.jpeg
-
+![Function_tree](file:///F:/Function_tree.jpeg)
 
 
  
