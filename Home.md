@@ -70,6 +70,9 @@ Welcome to the Repo-09 wiki!
 |6.|Digital Display or buzzer|
 |7.|Speed control mechanism|
 
+## 2.2 Function Tree
+
+F:\WhatsApp Image 2020-02-02 at 9.07.05 PM.jpeg
 
 
 
