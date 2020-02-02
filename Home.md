@@ -74,6 +74,18 @@ Welcome to the Repo-09 wiki!
 
 ![Function_tree](file:///F:/Function_tree.jpeg)
 
+## 2.3 Function Clustering
+
+![function_clustering](file:///F:/Function_clustering.jpeg)
+
+### 2.3.1 Sub Systems Identified 
+              1. Dough storing unit 
+              2. Making laddu unit 
+              3. Indication Unit
+              4. Casing Unit
+
+## 2.4
+
 
  
  
