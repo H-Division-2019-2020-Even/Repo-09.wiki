@@ -86,9 +86,14 @@ Welcome to the Repo-09 wiki!
 
 ## 2.4 Establishing Means –Morphological Chart 
 
+     ![Morph_chart](file:///F:/Morph_chart.jpeg)
+
 ## 2.5 2.5 Concept Generation 
    
-     2.5.1 Concept 1 
+### 2.5.1 Concept 1 
+
+   
+       
 
         
 
