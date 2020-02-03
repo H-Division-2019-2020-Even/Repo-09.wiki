@@ -86,7 +86,7 @@ Welcome to the Repo-09 wiki!
 
 ## 2.4 Establishing Means –Morphological Chart 
 
-     ![Morph_chart](file:///F:/Morph_chart.jpeg)
+![Morph_chart](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/Morph_chart.jpeg?raw=true)
 
 ## 2.5 2.5 Concept Generation 
    
