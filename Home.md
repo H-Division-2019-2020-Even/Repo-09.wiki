@@ -72,7 +72,7 @@ Welcome to the Repo-09 wiki!
 
 ## 2.2 Function Tree
 
-![Function_tree](file:///F:/Function_tree.jpeg)
+![Function_tree](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/WhatsApp%20Image%202020-02-02%20at%209.07.05%20PM.jpeg?raw=true)
 
 ## 2.3 Function Clustering
 
