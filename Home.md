@@ -123,5 +123,7 @@ Welcome to the Repo-09 wiki!
  
 # 3 Virtual Implementation
 ## 3.1 Image of 3D modeling of each subsystem and assembly of the entire system. 
+### Subsystem-1
+![subsystem_1_photo_1](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/subsystem_1_photo_1.png?raw=true)
 
 
