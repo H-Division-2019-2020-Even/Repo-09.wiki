@@ -126,12 +126,12 @@ Welcome to the Repo-09 wiki!
 |User Friendly|++|+|Datum|+|
 |Semi-Automatic|+|-|Datum|+|
 |Hygenic|+|+|Datum|-|
-|Portablity|+|-|Datum|+|
+|Portablity|-|-|Datum|+|
 |Cost|-|+|Datum|-|
 |Power Consumption|+|-|Datum|+|
 |+ score|+47|+23|0|+30|
-|- score|-6|-21|0|-14|
-|total|+41|+2|0|+16| 
+|- score|-13|-21|0|-14|
+|total|+34|+2|0|+16| 
 
 ## 2.6.3 Justification 
 |Concepts|Objectives|Score Given|Justification|
