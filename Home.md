@@ -139,4 +139,5 @@ Welcome to the Repo-09 wiki!
 ### Final Assembly
 ![final_assembly_photo_1](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/final_assembly_photo1.png?raw=true)
 
+![final_assembly-photo-2](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/final_assembly_photo2.png?raw=true)
 
