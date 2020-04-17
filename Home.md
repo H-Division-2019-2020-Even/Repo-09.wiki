@@ -82,7 +82,7 @@ Welcome to the Repo-09 wiki!
 
 ## 2.3 Function Clustering
 
-![Function_clustering](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/Function_clustering.jpeg?raw=true)
+![function_clustering](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/Function_clustering.jpeg?raw=true)
 
 ### 2.3.1 Sub Systems Identified 
               1. Dough storing unit 
