@@ -166,3 +166,5 @@ Welcome to the Repo-09 wiki!
 ## Subsytem-2
 ![circuit_dia_2](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/subsystem2.png?raw=true)
 
+# Flowchart of each subsystem and the entire system
+##substem 1
