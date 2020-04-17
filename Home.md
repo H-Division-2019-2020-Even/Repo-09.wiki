@@ -133,6 +133,10 @@ Welcome to the Repo-09 wiki!
 |- score|-6|-21|0|-14|
 |total|+41|+2|0|+16| 
 
+## 2.6.3 Justification 
+|Concepts|Objectives|Score Given|Justification|
+|---|---|---|---| 
+
  
  
 # 3 Virtual Implementation
@@ -154,4 +158,7 @@ Welcome to the Repo-09 wiki!
 ![final_assembly_photo_1](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/final_assembly_photo1.png?raw=true)
 
 ![final_assembly-photo-2](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/final_assembly_photo2.png?raw=true)
+
+# 4. Circuit diagram of each subsystem and the entire system. 
+ ## Subsystem-1
 
