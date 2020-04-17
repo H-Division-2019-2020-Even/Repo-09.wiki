@@ -161,4 +161,7 @@ Welcome to the Repo-09 wiki!
 
 # 4. Circuit diagram of each subsystem and the entire system. 
  ## Subsystem-1
+![subsystem-1](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/MY_circuit%20diagram.PNG?raw=true)
+
+## Subsytem-2
 
