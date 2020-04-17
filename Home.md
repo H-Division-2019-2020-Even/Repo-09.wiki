@@ -1,7 +1,6 @@
 Welcome to the Repo-09 wiki!
 # 1.**Problem Definition**
-## **Need Statement**:-Diminishing skilled labor for rolling sweets the laddu balls has created a need for a machine that can not only roll laddus but also could be extended to make gulab jamun and rosugulla dough balls.
-
+## **Need Statement**:-Laddu Making Machine
 
 |Sl No.|Questions|Answers|Objective/Constraints/Functions|
 |--|---------|-------|-------------|
