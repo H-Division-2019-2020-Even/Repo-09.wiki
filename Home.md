@@ -35,6 +35,7 @@ Welcome to the Repo-09 wiki!
 |5.|Machine should have less maintenance.|
 |6.|Machine should work on both normal electricity and in invertor too.|
 |7.|Machine should be hygienic|
+|8.|Machine should be semi-automatic|
 ### Problem definition version 1.1:- Design a semi-automatic dough ball making machine, which should be portable and user-friendly. The machine should consume less power and should have less maintenance and the machine should be hygienic. It should work on both normal electricity and invertor if the power supply goes.
 
 ## 1.4 Identify constraints
@@ -111,11 +112,15 @@ hyge
 
 # 2.6 Concept Selection
 ## 2.6.1 . Weightage selection of objective
-|---|-----|-------|
-|Sl no.|Objectives|Weightages|
-|1.|Machine should be portable|
-|2.|hygenic|
-|3.|
+
+|---|-------|-------|
+|Sl No.|Objectives|Weightages|
+|1.|Machine should be portable|7|
+|2.|hygenic|9|
+|3.|User-Friendly|8|
+|4.|Machine should have less maintenance.|7|
+|5.|Machine should consume less power|6|
+|6.|Machine should be semi-automatic|9|
  
  
 
