@@ -167,4 +167,6 @@ Welcome to the Repo-09 wiki!
 ![circuit_dia_2](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/subsystem2.png?raw=true)
 
 # Flowchart of each subsystem and the entire system
-##substem 1
+## subsystem 1
+
+![subsystem_1](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/chirag_flowchart.PNG?raw=true)
