@@ -119,6 +119,20 @@ Welcome to the Repo-09 wiki!
 |4.|Machine should have less maintenance| 7 |
 |5.|Machine should consume less power| 6 |
 |6.|Machine should be semi-automatic| 9 |
+
+## 2.6.2 Pugh Chart 
+| Objectives | Concept1 | Concept 2| Concept 3| Concept 4|
+|-------|-------|--------|----------|-------|
+|User Friendly|++|+|Datum|+|
+|Semi-Automatic|+|-|Datum|+|
+|Hygenic|+|+|Datum|-|
+|Portablity|+|-|Datum|+|
+|Cost|-|+|Datum|-|
+|Power Consumption|+|-|Datum|+|
+|+ score|+47|+23|0|+30|
+|- score|-6|-21|0|-14|
+|total|+41|+2|0|+16| 
+
  
  
 # 3 Virtual Implementation
