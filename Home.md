@@ -107,8 +107,7 @@ Welcome to the Repo-09 wiki!
 ![concept 3](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/concept%203.jpeg?raw=true)
        
 ### 2.5.4 Concept 4
-![concept_4](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/Concept_4.jpeg?raw=true)
-hyge
+![concept 4](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/concept%204.jpeg?raw=true)
 
 # 2.6 Concept Selection
 ## 2.6.1 . Weightage selection of objective
