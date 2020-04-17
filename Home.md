@@ -135,3 +135,8 @@ Welcome to the Repo-09 wiki!
 ### Subsystem-3
 
 ![subsystem-3](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/subsystem_3.png?raw=true)
+
+### Final Assembly
+![final_assembly_photo_1](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/final_assembly_photo1.png?raw=true)
+
+
