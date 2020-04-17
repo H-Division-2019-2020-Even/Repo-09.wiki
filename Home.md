@@ -131,11 +131,7 @@ Welcome to the Repo-09 wiki!
 |Power Consumption|+|-|Datum|+|
 |+ score|+47|+23|0|+30|
 |- score|-13|-21|0|-14|
-|total|+34|+2|0|+16| 
-
-## 2.6.3 Justification 
-|Concepts|Objectives|Score Given|Justification|
-|---|---|---|---| 
+|total|+34|+2|0|+16|
 
  
  
