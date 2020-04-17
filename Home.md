@@ -164,4 +164,5 @@ Welcome to the Repo-09 wiki!
 ![subsystem-1](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/MY_circuit%20diagram.PNG?raw=true)
 
 ## Subsytem-2
+![circuit_dia_2](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/subsystem2.png?raw=true)
 
