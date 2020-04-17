@@ -104,7 +104,7 @@ Welcome to the Repo-09 wiki!
 ![concept 2](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/untitled.png?raw=true)
 
 ### 2.5.3 Concept 3
-![Concept_3](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/Concept_3.jpeg?raw=true)
+![concept 3](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/concept%203.jpeg?raw=true)
        
 ### 2.5.4 Concept 4
 ![concept_4](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/Concept_4.jpeg?raw=true)
