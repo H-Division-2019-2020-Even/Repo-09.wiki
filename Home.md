@@ -112,15 +112,14 @@ hyge
 
 # 2.6 Concept Selection
 ## 2.6.1 . Weightage selection of objective
-
-|---|-------|-------|
 |Sl No.|Objectives|Weightages|
-|1.|Machine should be portable|7|
-|2.|hygenic|9|
-|3.|User-Friendly|8|
-|4.|Machine should have less maintenance.|7|
-|5.|Machine should consume less power|6|
-|6.|Machine should be semi-automatic|9|
+|---|-------|-------|
+|1.|Machine should be portable| 7 |
+|2.|Machine should be hygienic| 9 |
+|3.|User-Friendly| 8 |
+|4.|Machine should have less maintenance| 7 |
+|5.|Machine should consume less power| 6 |
+|6.|Machine should be semi-automatic| 9 |
  
  
 
