@@ -165,3 +165,6 @@ Welcome to the Repo-09 wiki!
 ## subsystem 1
 
 ![subsystem_1](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/chirag_flowchart.PNG?raw=true)
+
+#  BOM(Bill of material) of the system
+##susbsytem-1
