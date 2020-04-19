@@ -178,10 +178,6 @@ Welcome to the Repo-09 wiki!
 
 # Attachments of all the 3D part model (.ipt files) and assembly (.iam files). 
 
-## subsystem-1
-[subsystem_1](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/my_subsystem.ipt)
 
-## subsystem-4
-[subsytem 4](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/STand_1.ipt)
 
 
