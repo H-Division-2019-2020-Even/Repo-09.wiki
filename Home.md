@@ -170,6 +170,10 @@ Welcome to the Repo-09 wiki!
 ## susbsytem-1
 ![BOM_1](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/my_bom.png?raw=true)
 
+## subsystem-2
+![BOM-2](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/BOM-2.png?raw=true)
+
 ## subsystem-4
 ![BOM_4](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/BOM-4.png?raw=true)
+
 
