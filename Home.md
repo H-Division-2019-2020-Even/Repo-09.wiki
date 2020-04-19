@@ -176,7 +176,9 @@ Welcome to the Repo-09 wiki!
 ## subsystem-4
 ![BOM_4](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/BOM-4.png?raw=true)
 
-# Attachments of all the 3D part model (.ipt files) and assembly (.iam files). 
+# Attachments of all the 3D part model (.ipt files) and assembly (.iam files).
+
+[zip_of_ipt_and_iam](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/virtual_%20(2).zip)
 
 
 
