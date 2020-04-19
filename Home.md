@@ -178,7 +178,7 @@ Welcome to the Repo-09 wiki!
 
 # Attachments of all the 3D part model (.ipt files) and assembly (.iam files).
 
-[zip_iap_iam](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/virtual_.zip)
+[zip_iam_ipt](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/zip_ipt_iam.zip)
 
 
 
