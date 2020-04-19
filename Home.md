@@ -168,3 +168,6 @@ Welcome to the Repo-09 wiki!
 
 #  BOM(Bill of material) of the system
 ##susbsytem-1
+![BOM_1](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/my_bom.png?raw=true)
+
+
