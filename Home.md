@@ -183,14 +183,14 @@ Welcome to the Repo-09 wiki!
 # Functional specification 
 
 ## Subsystem-1 
-  Function: Dough Intake and push to the cutter
-  Parts used: Container, Helical Screw, Dc motor, cylindrical pipe outlet.  
-  Function Specification: The dough is put into the container(the hopper). Then it is pushed into the cylindrical pipe outlet using a helical screw which is placed inside the hopper so that the dough comes out in cylindrical shape for the cutting part.
+###  Function: Dough Intake and push to the cutter
+     Parts used: Container, Helical Screw, Dc motor, cylindrical pipe outlet.  
+     Function Specification: The dough is put into the container(the hopper). Then it is pushed into the cylindrical pipe outlet using a helical screw which is placed inside the hopper so that the dough comes out in cylindrical shape for the cutting part.
 
 ## Subsystem-2
 ### Function: Dough Cutting part
-   Parts used: Blade Holder, Blade, Dc motor, IR-Sensor
-   Function Specifications: When the dough comes out of the cylindrical pipe outlet, it cut into small cylindrical stips using an aluminum strip which is used as a blade. There is IR_sensor to count the number of small cylindrical balls.
+    Parts used: Blade Holder, Blade, Dc motor, IR-Sensor
+    Function Specifications: When the dough comes out of the cylindrical pipe outlet, it cut into small cylindrical stips using an aluminum strip which is used as a blade. There is IR_sensor to count the number of small cylindrical balls.
 
 ## Subsystem-3
 ### Function:Dough balls rotating section
@@ -198,6 +198,6 @@ Welcome to the Repo-09 wiki!
     Function Specification: After the cylindrical-shaped is being cut into small balls, these balls move to a rotating disk from which the dough balls become more circular and acquire accurate shape and size from where they are pushed out to a dispenser.
 
 ## Subsystem-4
-### Function: To hod the hopper/Container
+### Function: To hold the hopper/Container
     Parts used: Rectangular Base, Rectangular Legs
     Function Specification: It has 4 rectangular legs, with base on top. It is used to hold the container/hopper.
