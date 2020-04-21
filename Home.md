@@ -182,10 +182,27 @@ Welcome to the Repo-09 wiki!
 # Battery Sizing and Motor Sizing
 ### Motor for Subsystem-1
      Load Torque = (m*g*D)/2
-      m = 1 kg
+      m = 1.5 kg
       g = 9.8 m/s
-      D = 2 cm
+      D = 0.02 m
+      Therefore Load Torque is 0.1.47 => 1000 rpm motor
 
+### Motor for Subsystem-2
+             60 rpm motor
+
+### Motor for Subsystem-3
+             100 rpm motor
+
+### Battery Sizing
+          Power, P= (2*pi*N*T)//60 
+             P1 = (2*3.14*1000*0.147)/60 = 15.3
+             P2 = 12.566
+             P3 = 10.26
+              P1/V=1.25 A
+              P2/V=1.04A
+              P3/V=0.855 A
+            Total Current = 1.25+1.04+0.855 = 3.145 A.
+ 
 # Functional specification 
 
 ## Subsystem-1 
