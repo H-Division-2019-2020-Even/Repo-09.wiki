@@ -200,4 +200,8 @@ Welcome to the Repo-09 wiki!
 ## Subsystem-4
 ### Function: To hold the hopper/Container
     Parts used: Rectangular Base, Rectangular Legs
-    Function Specification: It has 4 rectangular legs, with base on top. It is used to hold the container/hopper.
+    Function Specification: It has 4 rectangular legs, with a base on top. It is used to hold the container/hopper.
+
+# Code for Machine
+
+[Code_for_Machine](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/code_for_machine.txt)
