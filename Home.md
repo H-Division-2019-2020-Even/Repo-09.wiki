@@ -166,6 +166,10 @@ Welcome to the Repo-09 wiki!
 
 ![subsystem_1](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/chirag_flowchart.PNG?raw=true)
 
+## subsystem 2
+
+![subsystem-2](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/WhatsApp%20Image%202020-05-09%20at%2011.28.26%20AM.jpeg?raw=true)
+
 ## Entire Flowchart
 
 ![Entire_flowchart](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/flowchart_entire.jpg?raw=true)
