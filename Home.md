@@ -238,4 +238,3 @@ Welcome to the Repo-09 wiki!
 
 # Code for Machine
 
-[Code_for_Machine](https://github.com/H-Division-2019-2020-Even/Repo-09/blob/master/code_for_machine.txt)
