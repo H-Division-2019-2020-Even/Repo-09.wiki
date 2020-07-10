@@ -6,7 +6,7 @@ Welcome to the Repo-09 wiki!
 |--|---------|-------|-------------|
 |1.|Machine should be fixed or portable?|The machine should be portable|Objective|
 |2.|What should be the maximum weight of the Machine?|The machine should be less than 4 kgs|Constraints|
-|3.|What should be the Size of the Machine?|Dimension: 1.5ft x 1.5ft x 1.5ft|Constraints|
+|3.|What should be the Size of the Machine?|Dimension: 2.5ft x 2.5ft x 2.5ft|Constraints|
 |4.|How many laddus should be made per minute?|2 balls per minute|Constraints|
 |5.|What should be the size of the laddu?|It must prepare both small and big laddus|Objective|
 |6.|Should the machine be user-friendly?|Yes|Objective|
@@ -46,7 +46,7 @@ Welcome to the Repo-09 wiki!
 |4.|Machine should work for a minimum of 3 hours|
 |5.|Machine should cost less than Rs 4000|
 
-### Problem definition version 1.2:- Design a semi-automatic laddu making machine, which should be portable and user-friendly. The machine should consume less power and should have less maintenance and it should be hygienic. It should work on both normal electricity and invertor if the power supply goes. The machine should weigh less than 4 kgs. The dimension of the machine is 1.5ft x 1.5ft x 1.5ft. It should work for a minimum of 3 hours continuously, making 2 laddus per minute. The cost of the machine should not be more than Rs. 4000.
+### Problem definition version 1.2:- Design a semi-automatic laddu making machine, which should be portable and user-friendly. The machine should consume less power and should have less maintenance and it should be hygienic. It should work on both normal electricity and invertor if the power supply goes. The machine should weigh less than 4 kgs. The dimension of the machine is 2.5ft x 2.5ft x 2.5ft. It should work for a minimum of 3 hours continuously, making 2 laddus per minute. The cost of the machine should not be more than Rs. 4000.
 
 ## 1.5 Establish Functions
 |Sl No.|Functions|
@@ -59,7 +59,7 @@ Welcome to the Repo-09 wiki!
 |6.|A sensor to check if the dough is present or not|
 |7.|One more sensor to count the number of laddus|
 
-### Problem definition version 1.3:- Design a semi-automatic laddu making machine, which should be portable and user-friendly. The machine should consume less power and should have less maintenance and it should be hygienic. It should work on both normal electricity and invertor if the power supply goes. The machine should weigh less than 4 kgs. The dimension of the machine is 1.5ft x 1.5ft x 1.5ft. It should work for a minimum of 3 hours continuously, making 2 laddus per minute. The cost of the machine should not be more than Rs. 4000. There must be a container to store the laddus for some time. There must a rotating disk for rotating the laddus and a dispenser to dispense the laddus. There should be a sensor to check if the dough is present or not and more sensor to count the number of dough. The machine should have a digital panel display with a speed control mechanism for user-friendly operation.
+### Problem definition version 1.3:- Design a semi-automatic laddu making machine, which should be portable and user-friendly. The machine should consume less power and should have less maintenance and it should be hygienic. It should work on both normal electricity and invertor if the power supply goes. The machine should weigh less than 4 kgs. The dimension of the machine is 2.5ft x 2.5ft x 2.5ft. It should work for a minimum of 3 hours continuously, making 2 laddus per minute. The cost of the machine should not be more than Rs. 4000. There must be a container to store the laddus for some time. There must a rotating disk for rotating the laddus and a dispenser to dispense the laddus. There should be a sensor to check if the dough is present or not and more sensors to count the number of dough. The machine should have a digital panel display with a speed control mechanism for user-friendly operation.
 
 # 2. Conceptual Design and Product Architecture
 ## 2.1 Establishing Functions
